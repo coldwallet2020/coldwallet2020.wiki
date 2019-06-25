@@ -3,6 +3,7 @@
 
 * [Home](https://github.com/coldwallet2020/coldwallet2020/wiki)
 * [FAQ](https://github.com/coldwallet2020/coldwallet2020/wiki)
+* [Transparency](https://github.com/coldwallet2020/coldwallet2020/wiki/Transparency)
 * [Official Website](https://coldwallet2020.com)
 
 **Import Private Key**
