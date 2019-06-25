@@ -1,5 +1,6 @@
 ### SOON
-![](https://coldwallet2020.com/wiki.png)
+![](https://github.com/coldwallet2020/coldwallet2020/blob/master/XOJO/Images/coldwiki140.png)
+
 
 * [Home](https://github.com/coldwallet2020/coldwallet2020/wiki)
 * [FAQ](https://github.com/coldwallet2020/coldwallet2020/wiki)
