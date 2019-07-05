@@ -1,5 +1,7 @@
 ### You cannot import private keys into an existing HD wallet. Importing private keys requires you to create a new wallet file that will only contain the imported private keys.
 
+> Available for Bitcoin and many other coins that have an Electrum-based wallet.
+
 The wallet creation wizard looks like the following:
 
 ![](https://github.com/coldwallet2020/coldwallet2020/blob/master/wiki/images/electrum1.png)
