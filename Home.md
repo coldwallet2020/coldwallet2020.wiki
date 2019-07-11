@@ -1,7 +1,7 @@
 ![](https://github.com/coldwallet2020/coldwallet2020/blob/master/XOJO/Images/coldwiki240.png)
 
 * [Home](https://github.com/coldwallet2020/coldwallet2020/wiki)
-* [FAQ](https://github.com/coldwallet2020/coldwallet2020/wiki)
+* [FAQ](https://github.com/coldwallet2020/coldwallet2020/wiki/FAQ)
 * [Transparency](https://github.com/coldwallet2020/coldwallet2020/wiki/Transparency)
 * [Official Website](https://coldwallet2020.com)
 
